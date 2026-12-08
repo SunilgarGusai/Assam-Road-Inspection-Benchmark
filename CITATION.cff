@@ -1,36 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the associated study and this repository."
-title: "Assam Road Inspection Benchmark"
-type: software
-version: "1.0.0-repository"
+message: "Cite this aggregate-evidence repository using its immutable commit. The associated manuscript is not yet published."
+title: "Assam Road Inspection Benchmark: Corrected Historical Analysis"
+type: dataset
+version: "2.0.0"
 repository-code: "https://github.com/SunilgarGusai/Assam-Road-Inspection-Benchmark"
-license: MIT
 authors:
-  - family-names: "Gusai"
-    given-names: "Sunilgar L."
+  - family-names: Gusai
+    given-names: Sunilgar L.
     orcid: "https://orcid.org/0009-0004-0739-4812"
-  - family-names: "Jadeja"
-    given-names: "Manoharsinh R."
+  - family-names: Jadeja
+    given-names: Manoharsinh R.
     orcid: "https://orcid.org/0000-0003-1833-4730"
-abstract: "Frozen reproducibility benchmark for leakage-controlled, multi-event flood-road inspection prioritisation in Assam, India, including unseen-event and held-out-geography validation under sparse hazard observations and inspection-budget constraints."
+abstract: "Aggregate evidence for validation-dependent feature utility and realized decision reliability in historical flood-road inspection, Assam 2020–2023. Outcomes are SAR exposure proxies."
 keywords:
-  - road networks
-  - flood risk
-  - disaster risk reduction
+  - flood exposure
+  - road inspection
+  - temporal transfer
   - spatial validation
-  - network science
-  - machine learning
-  - remote sensing
-  - Assam
-  - reproducible research
-preferred-citation:
-  type: article
-  title: "Budgeted Road Inspection Prioritisation under Sparse Flood Observations: A Leakage-Safe Multi-Event Benchmark in Assam, India"
-  authors:
-    - family-names: "Gusai"
-      given-names: "Sunilgar L."
-      orcid: "https://orcid.org/0009-0004-0739-4812"
-    - family-names: "Jadeja"
-      given-names: "Manoharsinh R."
-      orcid: "https://orcid.org/0000-0003-1833-4730"
-  notes: "Associated manuscript is being prepared for journal communication. Final bibliographic metadata and DOI will be added after publication."
+  - robust optimization
