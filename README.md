@@ -1,3 +1,5 @@
+> **Historical correction and version boundary:** The original frozen P10 V10.1 calculations below are preserved for traceability. A later audit found incomplete ERA5 spatial coverage and out-of-domain interpolation in the legacy rainfall archive; rainfall-dependent legacy results should not be interpreted as corrected evidence. See the [corrected historical analysis](historical-v2/README.md) and [correction notice](historical-v2/docs/LEGACY_CORRECTION_NOTICE_DRAFT.md). The corrected study evaluates SAR exposure proxies, not verified road closures. Robust LP does not outperform comparable nominal LP on mean realized worst-case capture.
+
 <p align="center">
   <img src="docs/assets/repository-banner.gif" alt="Assam Road Inspection Benchmark" width="100%" />
 </p>

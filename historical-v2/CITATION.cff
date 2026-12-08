@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Provisional repository citation; confirm metadata and version after author-approved release."
+title: "Assam Road Inspection Benchmark: Corrected Historical Analysis"
+type: dataset
+authors:
+  - family-names: Gusai
+    given-names: Sunilgar L.
+    orcid: "https://orcid.org/0009-0004-0739-4812"
+  - family-names: Jadeja
+    given-names: Manoharsinh R.
+    orcid: "https://orcid.org/0000-0003-1833-4730"
+version: "2.0.0"
+repository-code: "https://github.com/SunilgarGusai/Assam-Road-Inspection-Benchmark"
+keywords:
+  - flood exposure proxy
+  - temporal transfer
+  - spatial validation
+  - robust optimization
+  - road inspection

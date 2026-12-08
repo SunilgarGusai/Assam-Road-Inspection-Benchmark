@@ -1,0 +1,10 @@
+fold,features,feasible_inner_folds,selected_C,selected_weight,inner_macro_ap,fallback
+forward_1_purged,static,0,1,balanced,,True
+forward_1_purged,rain,0,1,balanced,,True
+forward_1_purged,combined,0,1,balanced,,True
+forward_2_purged,static,1,1,balanced,,True
+forward_2_purged,rain,1,1,balanced,,True
+forward_2_purged,combined,1,1,balanced,,True
+forward_3_purged,static,2,10,balanced,0.05813898312748632,False
+forward_3_purged,rain,2,10,none,0.023879304968283478,False
+forward_3_purged,combined,2,1,none,0.03418114192168681,False

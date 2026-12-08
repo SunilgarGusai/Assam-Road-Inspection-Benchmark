@@ -1,0 +1,4 @@
+outer,inner_event,train_before,train,train_positive,validation,validation_positive,feasible
+forward_2_purged,ASSAM_2021_AUG,13598,13592,43,12001,128,True
+forward_3_purged,ASSAM_2021_AUG,15235,15228,55,7213,109,True
+forward_3_purged,ASSAM_2022_JUNE,22448,20658,152,2907,27,True
