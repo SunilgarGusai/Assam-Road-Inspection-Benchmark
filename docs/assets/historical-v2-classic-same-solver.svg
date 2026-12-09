@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 545" role="img" aria-labelledby="t d">
+<title id="t">Numerical optimization and realized capture</title><desc id="d">Numerical gap decreases from 0.02357 to 0.000060. Comparable nominal LP has slightly higher realized worst-case capture than robust LP.</desc>
+<rect width="1320" height="545" rx="26" fill="#f8fafc"/><g font-family="Segoe UI,Arial,sans-serif">
+<text x="58" y="60" font-size="30" font-weight="700" fill="#0f172a">Numerical optimality is not realized decision reliability</text>
+<text x="58" y="94" font-size="18" fill="#64748b">Corrected historical evidence · predicted gap versus retrospective capture</text>
+<rect x="55" y="125" width="570" height="345" rx="22" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="82" y="170" font-size="23" font-weight="700" fill="#0f172a">Numerical upper-bound gap</text><text x="82" y="200" font-size="16" fill="#64748b">Mean absolute gap · lower is better</text>
+<rect x="82" y="229" width="510" height="90" rx="14" fill="#e0f2fe"/><text x="104" y="259" font-size="17" fill="#075985">Earlier robust heuristic</text><text x="104" y="299" font-size="32" font-weight="700" fill="#075985">0.02357</text>
+<rect x="82" y="333" width="510" height="90" rx="14" fill="#ecfdf5"/><text x="104" y="363" font-size="17" fill="#047857">LP-guided feasible rounding</text><text x="104" y="403" font-size="32" font-weight="700" fill="#047857">0.000060</text>
+<rect x="650" y="125" width="615" height="345" rx="22" fill="#fff" stroke="#cbd5e1"/>
+<text x="680" y="170" font-size="23" font-weight="700" fill="#0f172a">Realized worst-case capture</text><text x="680" y="200" font-size="16" fill="#64748b">Comparable LP objectives · mean normalized proxy</text>
+<text x="680" y="251" font-size="16" fill="#334155">Robust LP</text><rect x="818" y="229" width="295.481" height="30" rx="7" fill="#14b8a6"/><text x="1123.481" y="251" font-size="17" font-weight="700" fill="#0f172a">0.20378</text><text x="680" y="309" font-size="16" fill="#334155">Nominal LP</text><rect x="818" y="287" width="296.728" height="30" rx="7" fill="#8b5cf6"/><text x="1124.728" y="309" font-size="17" font-weight="700" fill="#0f172a">0.20464</text><text x="680" y="367" font-size="16" fill="#334155">Mean-utility LP</text><rect x="818" y="345" width="258.274" height="30" rx="7" fill="#f59e0b"/><text x="1086.274" y="367" font-size="17" font-weight="700" fill="#0f172a">0.17812</text>
+<text x="680" y="435" font-size="16" font-weight="700" fill="#5b21b6">Robust minus nominal: −0.00086</text>
+<text x="55" y="514" font-size="17" fill="#475569">42 correlated context-budget comparisons; descriptive, not independent replications or measured operational benefits.</text>
+</g></svg>
